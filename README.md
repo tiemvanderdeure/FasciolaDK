@@ -33,7 +33,9 @@ Pkg.instantiate()
   - `2_inla.R` - Runs INLA models in R and writes resulting posteriors to .csv files
   - `3_figuredata.jl`  & `3_figures.jl` - Figure and Table generation
   - `4_estimate_cor.jl` - Supplementary analysis - estimates correlation between liver fluke and other liver disease within herds
+  - `5_vetstat.jl` - Supplementary analysis on drug use from VetStat
 
 - **`images/`** - Generated figures and tables
 
-
+## Data
+The data used in this study was provided for the purpose of the study by SEGES.

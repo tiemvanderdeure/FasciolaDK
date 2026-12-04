@@ -217,12 +217,12 @@ fig3, figsup_posteriors = map([envs_sorted[1:10], envs_sorted[11:end]]) do envs
         mapping(
             :y => renamer(envlabels) => "",
             :value => "Posterior effect (log-odds)",
-            color = :model => renamer(modellabels) => "Included effects",
+            color = :model => renamer(modellabels) => "Adjustment set",
             dodge = :model => renamer(modellabels),
         )
 
     grid = draw!(fig[1, 1], spec,
-        scales(Color = (; palette = from_continuous(:viridis)));
+        scales(Color = (; palette = cgrad(:batlow, 5; categorical=true, rev = true)));
         axis = (
             limits = ((0.5,n_env +0.5), (-ylim, ylim)),
             xticklabelrotation = pi / 4,
